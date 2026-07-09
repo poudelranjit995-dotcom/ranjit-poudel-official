@@ -43,3 +43,22 @@
 **"Keep Learning, Keep Coding, Keep Growing 🚀"**
 
 — Ranjit Poudel
+# 👋 Hi, I'm Ranjit Poudel
+
+<div align="center">
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ranjit Website</title>
+</head>
+
+<body>
+
+<h1>Welcome to my Website</h1>
+
+<img src="IMG_20260630_080635.jpg" width="300">
+
+<img src="IMG_20260703_080547.jpg" width="300">
+
+</body>
+</html>
